@@ -89,7 +89,7 @@ Two decisions make this work:
 | Pull cursor is the server's `seq`, not a timestamp | Phone clocks are wrong often enough; `seq` is the order the server actually received things | One more column, and the cursor means nothing outside this server |
 | Each push is one transaction | A batch lands whole or not at all, so the phone never has to guess which half made it | One invalid record rejects the whole batch (the form validates before saving, so this should not happen in practice) |
 | CSV with BOM and `;` instead of `.xlsx` | Opens with a double click in Excel, no library, and the office's VBA can import it | No formatting or multiple sheets |
-| The service worker caches only the app shell, never `/api` | Offline data has one home (IndexedDB), so there is no stale API cache to debug | — |
+| The service worker caches only the app shell, never `/api` | Offline data has one home (IndexedDB), so there is no stale API cache to debug | Nothing worth noting |
 
 **Not in this demo, on purpose:** login. In production each driver signs in once while online, and the server takes the driver from the session instead of from the request body.
 
