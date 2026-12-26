@@ -140,3 +140,7 @@ src/sync.ts        save, push pending, pull new, one sync at a time
 src/App.tsx        form, list with status, online badge
 test/              the tests above
 ```
+
+## License
+
+[MIT](LICENSE).

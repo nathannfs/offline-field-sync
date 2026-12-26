@@ -1,6 +1,7 @@
 {
   "name": "offline-field-sync",
   "private": true,
+  "license": "MIT",
   "version": "1.0.0",
   "type": "module",
   "description": "Offline-first PWA for recording field collections without signal, with idempotent sync to the office.",
